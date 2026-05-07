@@ -1,0 +1,15 @@
+{
+  "name": "Executive AI Agent",
+  "description": "A high-fidelity Digital Chief of Staff for CEOs, providing autonomous briefing, email triage, meeting intelligence, and expense capture.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "AI-powered Daily Briefing",
+    "Automated Email Triage",
+    "Ambient Meeting Capture",
+    "Business Intelligence Insights",
+    "Multi-modal Expense Capture"
+  ]
+}
